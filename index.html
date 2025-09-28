@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Module: Scale Drawings</title>
+
+    <!-- MathJax Configuration and Library -->
+    <!-- This script loads the MathJax library which will find and render the LaTeX in the document. -->
+    <script>
+        MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+          }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <!-- Internal CSS for Styling -->
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 25px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .example, .exercise {
+            background-color: #ecf0f1;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #3498db;
+            border-radius: 5px;
+        }
+        .solution {
+            background-color: #e8f6f3;
+            padding: 15px;
+            margin-top: 10px;
+            border: 1px dashed #1abc9c;
+            border-radius: 5px;
+        }
+        .exercise-list ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+        .exercise-list li {
+            margin-bottom: 15px;
+        }
+        button {
+            display: block;
+            margin: 30px auto;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #fff;
+            background-color: #2980b9;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #3498db;
+        }
+        #answers-section {
+            display: none; /* Initially hidden */
+            background-color: #fff9e6;
+            padding: 20px;
+            border: 1px solid #f1c40f;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Learning Module: Scale Drawings</h1>
+
+    <h2>1. What is a Scale Drawing?</h2>
+    <p>
+        A <strong>scale drawing</strong> is a proportional, two-dimensional drawing of an object. It is a representation that is either smaller or larger than the actual object, but all parts are in the correct proportion. You encounter scale drawings all the time in things like:
+    </p>
+    <ul>
+        <li><strong>Maps:</strong> A map is a small-scale drawing of a large area.</li>
+        <li><strong>Blueprints:</strong> An architect's plan for a house is a scale drawing.</li>
+        <li><strong>Model Kits:</strong> A model airplane is a physical scale model based on a drawing.</li>
+    </ul>
+    <p>
+        The key to a scale drawing is the <strong>scale</strong>, which is a ratio that relates the length on the drawing to the actual length of the object.
+    </p>
+
+    <h2>2. Types of Scales</h2>
+    <p>There are two common ways to write a scale:</p>
+    
+    <h3>a) Scale with Units</h3>
+    <p>
+        This type of scale compares two different units. For example, a map might have a scale of:
+        $$1 \text{ cm} : 50 \text{ km}$$
+        This means that every <strong>1 centimeter</strong> on the map represents <strong>50 kilometers</strong> in real life. The units are explicitly stated and are different.
+    </p>
+
+    <h3>b) Scale without Units (Unitless Ratio)</h3>
+    <p>
+        This type of scale uses a ratio where both numbers refer to the same unit. For example, a blueprint might use a scale of:
+        $$1 : 200$$
+        This means that <strong>1 unit</strong> of measurement on the drawing represents <strong>200 of the same units</strong> in real life. So:
+        <ul>
+            <li>1 <strong>inch</strong> on the drawing = 200 <strong>inches</strong> in real life.</li>
+            <li>1 <strong>centimeter</strong> on the drawing = 200 <strong>centimeters</strong> in real life.</li>
+        </ul>
+        When using a unitless ratio, you must ensure you are working with consistent units during calculations.
+    </p>
+
+    <h2>3. Calculation Examples</h2>
+
+    <h3>Example 1: Finding the Actual Length</h3>
+    <div class="example">
+        <p><strong>Problem:</strong> A map uses a scale of $1 \text{ inch} : 20 \text{ miles}$. The distance between two cities on the map is $3.5$ inches. What is the actual distance between the cities?</p>
+        <div class="solution">
+            <strong>Solution:</strong><br>
+            We can set up a proportion to solve this. Let $x$ be the actual distance in miles.
+            <p>
+                The scale gives us the ratio: 
+                $$ \frac{\text{Drawing Length}}{\text{Actual Length}} = \frac{1 \text{ inch}}{20 \text{ miles}} $$
+            </p>
+            <p>
+                Now, we set up the proportion with the values we know:
+                $$ \frac{3.5 \text{ inches}}{x \text{ miles}} = \frac{1 \text{ inch}}{20 \text{ miles}} $$
+            </p>
+            <p>
+                To solve for $x$, we can cross-multiply:
+                $$ 1 \cdot x = 3.5 \cdot 20 $$
+                $$ x = 70 $$
+            </p>
+            <strong>The actual distance between the cities is 70 miles.</strong>
+        </div>
+    </div>
+
+    <h3>Example 2: Finding the Drawing Length</h3>
+    <div class="example">
+        <p><strong>Problem:</strong> An engineer is creating a blueprint of a rectangular machine part. The actual length of the part is 4 meters. The blueprint's scale is $1:50$. How long should the part be on the blueprint in centimeters?</p>
+        <div class="solution">
+            <strong>Solution:</strong><br>
+            The scale $1:50$ is unitless, so we must first make our units consistent. Since the answer is requested in centimeters, let's convert the actual length to centimeters.
+            <p>
+                Actual length: $4 \text{ meters} \times 100 \frac{\text{cm}}{\text{m}} = 400 \text{ cm}$
+            </p>
+            <p>
+                The scale gives us the ratio:
+                $$ \frac{\text{Drawing Length}}{\text{Actual Length}} = \frac{1}{50} $$
+            </p>
+            <p>
+                Let $y$ be the drawing length in centimeters. Set up the proportion:
+                $$ \frac{y \text{ cm}}{400 \text{ cm}} = \frac{1}{50} $$
+            </p>
+            <p>
+                Cross-multiply to solve for $y$:
+                $$ 50 \cdot y = 1 \cdot 400 $$
+                $$ 50y = 400 $$
+                $$ y = \frac{400}{50} = 8 $$
+            </p>
+            <strong>The length of the part on the blueprint should be 8 cm.</strong>
+        </div>
+    </div>
+    
+    <h2>4. Exercises</h2>
+    <div class="exercise-list">
+        <ol>
+            <li>A floor plan for a house is drawn with a scale of $1 : 120$. If a room on the plan measures 4 cm by 5 cm, what are the actual dimensions of the room in meters?</li>
+            <li>A model of a skyscraper is built to a scale of $1 \text{ inch} : 50 \text{ feet}$. If the actual skyscraper is 800 feet tall, how tall is the model in inches?</li>
+            <li>On a world map, the scale is $1 \text{ cm} : 400 \text{ km}$. The measured distance between London and Moscow on the map is 6.25 cm. What is the approximate actual distance?</li>
+            <li>A biologist is drawing a diagram of a cell. The actual cell is 0.05 mm wide. If she wants the drawing of the cell to be 10 cm wide, what scale (in the form $1 : n$) should she use? (Hint: Convert units to be the same first).</li>
+            <li>A car is 4.5 meters long. A toy company wants to create a model of the car that is 15 cm long. What is the scale of the model as a unitless ratio ($1 : n$)?</li>
+            <li>The scale on a blueprint is $1/4 \text{ inch} = 1 \text{ foot}$. A rectangular room on the blueprint is 3 inches long and 2.5 inches wide. What is the actual area of the room in square feet?</li>
+            <li>An artist creates a giant sculpture of an ant. A real ant is 6 mm long. The sculpture is 1.8 meters long. What is the scale of the sculpture to the real ant? ($n : 1$)</li>
+            <li>On a nautical chart, the scale is $1:80,000$. The distance between two lighthouses on the chart is 22 cm. What is the actual distance in kilometers?</li>
+            <li>A landscape architect's plan has a scale of $1 \text{ cm} : 2.5 \text{ m}$. A garden path is drawn as 15.4 cm long on the plan. What is the actual length of the path?</li>
+            <li>The wingspan of a Boeing 747 airplane is approximately 64 meters. If you are drawing a model of this plane with a scale of $1:400$, what will the wingspan of your drawing be in centimeters?</li>
+        </ol>
+    </div>
+
+    <button id="toggle-answers-btn">Show Answers</button>
+
+    <div id="answers-section">
+        <h3>Answers to Exercises</h3>
+        <ol>
+            <li>
+                <strong>Solution:</strong> Scale $1:120$.<br>
+                Actual width = $4 \text{ cm} \times 120 = 480 \text{ cm} = 4.8 \text{ m}$.<br>
+                Actual length = $5 \text{ cm} \times 120 = 600 \text{ cm} = 6.0 \text{ m}$.<br>
+                The room is <strong>4.8 meters by 6.0 meters</strong>.
+            </li>
+            <li>
+                <strong>Solution:</strong> Scale $1 \text{ inch} : 50 \text{ feet}$. Let $x$ be the model height.<br>
+                $$ \frac{x \text{ inches}}{800 \text{ feet}} = \frac{1 \text{ inch}}{50 \text{ feet}} \implies 50x = 800 \implies x = 16 $$
+                The model is <strong>16 inches tall</strong>.
+            </li>
+            <li>
+                <strong>Solution:</strong> Scale $1 \text{ cm} : 400 \text{ km}$.<br>
+                Actual distance = $6.25 \text{ cm} \times 400 \text{ km/cm} = 2500 \text{ km}$.<br>
+                The actual distance is <strong>2500 km</strong>.
+            </li>
+            <li>
+                <strong>Solution:</strong> Drawing = 10 cm, Actual = 0.05 mm. Convert to the same unit (mm): 10 cm = 100 mm.<br>
+                Scale is Drawing : Actual $\implies 100 \text{ mm} : 0.05 \text{ mm}$.<br>
+                To get the form $n:1$, divide both sides by the actual size (0.05):
+                $$ \frac{100}{0.05} : \frac{0.05}{0.05} \implies 2000 : 1 $$
+                The scale is <strong>2000 : 1</strong>. (Note: this is an enlargement scale).
+            </li>
+            <li>
+                <strong>Solution:</strong> Drawing = 15 cm, Actual = 4.5 m. Convert to same unit (cm): 4.5 m = 450 cm.<br>
+                Scale is Drawing : Actual $\implies 15 \text{ cm} : 450 \text{ cm}$.<br>
+                To get the form $1:n$, divide both sides by the drawing size (15):
+                $$ \frac{15}{15} : \frac{450}{15} \implies 1 : 30 $$
+                The scale is <strong>1 : 30</strong>.
+            </li>
+            <li>
+                <strong>Solution:</strong> Scale $0.25 \text{ in} = 1 \text{ ft}$.<br>
+                Actual length: $3 \text{ in} \div 0.25 \text{ in/ft} = 12 \text{ ft}$.<br>
+                Actual width: $2.5 \text{ in} \div 0.25 \text{ in/ft} = 10 \text{ ft}$.<br>
+                Actual area = $12 \text{ ft} \times 10 \text{ ft} = 120 \text{ sq ft}$.<br>
+                The actual area is <strong>120 square feet</strong>.
+            </li>
+            <li>
+                <strong>Solution:</strong> Drawing (sculpture) = 1.8 m, Actual (ant) = 6 mm. Convert to same unit (mm): 1.8 m = 1800 mm.<br>
+                Scale is Drawing : Actual $\implies 1800 \text{ mm} : 6 \text{ mm}$.<br>
+                To get the form $n:1$, divide both sides by 6:
+                $$ \frac{1800}{6} : \frac{6}{6} \implies 300 : 1 $$
+                The scale is <strong>300 : 1</strong>.
+            </li>
+            <li>
+                <strong>Solution:</strong> Scale $1:80,000$. Drawing distance = 22 cm.<br>
+                Actual distance = $22 \text{ cm} \times 80,000 = 1,760,000 \text{ cm}$.<br>
+                Convert to km: $1,760,000 \text{ cm} \div 100,000 \text{ cm/km} = 17.6 \text{ km}$.<br>
+                The actual distance is <strong>17.6 km</strong>.
+            </li>
+            <li>
+                <strong>Solution:</strong> Scale $1 \text{ cm} : 2.5 \text{ m}$.<br>
+                Actual length = $15.4 \text{ cm} \times 2.5 \text{ m/cm} = 38.5 \text{ m}$.<br>
+                The actual path length is <strong>38.5 meters</strong>.
+            </li>
+            <li>
+                <strong>Solution:</strong> Scale $1:400$. Actual wingspan = 64 m.<br>
+                First, find drawing wingspan in meters: $64 \text{ m} \div 400 = 0.16 \text{ m}$.<br>
+                Now convert to centimeters: $0.16 \text{ m} \times 100 \text{ cm/m} = 16 \text{ cm}$.<br>
+                The drawing's wingspan will be <strong>16 cm</strong>.
+            </li>
+        </ol>
+    </div>
+
+</div>
+
+<!-- JavaScript for the button functionality -->
+<script>
+    document.getElementById('toggle-answers-btn').addEventListener('click', function() {
+        var answersSection = document.getElementById('answers-section');
+        if (answersSection.style.display === 'none' || answersSection.style.display === '') {
+            answersSection.style.display = 'block';
+            this.textContent = 'Hide Answers';
+        } else {
+            answersSection.style.display = 'none';
+            this.textContent = 'Show Answers';
+        }
+    });
+</script>
+
+</body>
+</html>
